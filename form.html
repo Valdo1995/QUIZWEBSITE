@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>FORM WRITE</title>
+    <link rel="stylesheet" href="form.css">
+</head>
+<body>
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="contact-content">
+                <h2>Isi Form Setelah Melakukan Quiz</h2>
+                <p class="section-subtitle">Harap Di Isi Form Tersebut</p>
+
+                <form id="contactForm" class="contact-form">
+                    <div class="form-group">
+                        <input type="text" id="name" name="name" placeholder="Your Name" required>
+                        <span class="error-message" id="nameError"></span>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" name="email" placeholder="Your Email" required>
+                        <span class="error-message" id="emailError"></span>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" name="message" placeholder="Your Message" rows="5" required></textarea>
+                        <span class="error-message" id="messageError"></span>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send Now</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js">
+
+</script>
+</body>
+</html>
